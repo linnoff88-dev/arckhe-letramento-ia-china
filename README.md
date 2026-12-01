@@ -1,24 +1,13 @@
-ï»¿# Letramento em IA na China
+[![arckhe-letramento-ia-china — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-letramento-ia-china/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Letramento em IA na China
 
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+Levantamento (set/2026) do que a China está fazendo em letramento em IA — escolas, universidades, trabalhadores, idosos, servidores e pequenas empresas — com regras de uso, leitura crítica, comparação com os EUA e lições para o Brasil.
 
-Levantamento (set/2026) do que a China estêÂ¡ fazendo em letramento em IA ê¢â¬â escolas, universidades, trabalhadores, idosos, servidores e pequenas empresas ê¢â¬â com regras de uso, leitura crêÂ­tica, comparaêÂ§êÂ£o com os EUA e liêÂ§êÂµes para o Brasil.
+- Página: https://linnoff88-dev.github.io/arckhe-letramento-ia-china/guia/
+- Relatório em texto: [RELATORIO.md](RELATORIO.md)
+- Complemento: [Letramento em IA nos EUA](https://linnoff88-dev.github.io/arckhe-letramento-ia-china/guia/)
 
-- PêÂ¡gina: https://linnoff88-dev.github.io/arckhe-/guia/
-- RelatêÂ³rio em texto: [RELATORIO.md](RELATORIO.md)
-- Complemento: [Letramento em IA nos EUA](https://linnoff88-dev.github.io/arckhe-/guia/)
-
-Parte do [ARCKHÉ AI](https://ARCKHÉ AI).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-letramento-ia-china).

@@ -1,7 +1,7 @@
 # Letramento em IA na China — o que está acontecendo (set/2026)
 
 > Pesquisa de 28/09/2026 com fontes oficiais chinesas e análises independentes (links no fim).
-> Complemento do levantamento dos EUA: https://linnoff88-dev.github.io/arckhe-/guia/
+> Complemento do levantamento dos EUA: https://linnoff88-dev.github.io/arckhe-letramento-ia-china/guia/
 > **Método:** os fatos centrais (plano "IA+Educaçêo", guias de 2025, Pequim, "IA+", pontos-chave de 2026, escolas-base, Zhejiang) foram conferidos no texto oficial. Números de fonte única estêo sinalizados.
 
 ## 1. Linha do tempo
