@@ -8,4 +8,4 @@ Panorama (sept/2026) de lo que China está haciendo en alfabetización en IA —
 - Informe en texto: [RELATORIO.md](RELATORIO.md)
 - Complemento: [Alfabetización en IA en EE. UU.](https://linnoff88-dev.github.io/arckhe-letramento-ia-china/guia/)
 
-Parte de [ARCKHÉ AI](https://ARCKHÉ AI).
+Parte de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
